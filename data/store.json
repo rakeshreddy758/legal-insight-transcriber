@@ -1,0 +1,1250 @@
+{
+  "users": [],
+  "cases": [
+    {
+      "id": "case-demo-101",
+      "caseNumber": "CV-2026-0418",
+      "title": "Meridian Logistics v. Alderbridge Warehousing",
+      "description": "Synthetic demonstration case involving a commercial cold-storage lease dispute, contested equipment inspection logs, and delayed shipment liability claims.",
+      "courtName": "Commercial Division, District Court (Fictional)",
+      "hearingDate": "2026-03-18",
+      "status": "Completed",
+      "isDemo": true,
+      "ownerId": null,
+      "audioFileId": "audio-demo-101",
+      "createdAt": "2026-03-19T09:15:00.000Z",
+      "updatedAt": "2026-03-19T09:24:00.000Z"
+    },
+    {
+      "id": "case-demo-102",
+      "caseNumber": "ARB-2026-0192",
+      "title": "Northbank Construction Safety Arbitration",
+      "description": "Synthetic arbitration excerpt examining scaffolding certification timelines, subcontractor incident photographs, and witness accounts regarding site access.",
+      "courtName": "Regional Labor Arbitration Panel (Fictional)",
+      "hearingDate": "2026-04-02",
+      "status": "Completed",
+      "isDemo": true,
+      "ownerId": null,
+      "audioFileId": "audio-demo-102",
+      "createdAt": "2026-04-03T14:20:00.000Z",
+      "updatedAt": "2026-04-03T14:31:00.000Z"
+    },
+    {
+      "id": "case-demo-103",
+      "caseNumber": "ADM-2026-0874",
+      "title": "Civic Transit Authority v. Crestline Zoning Board",
+      "description": "Synthetic administrative appeal reviewing acoustic impact measurements, parcel boundary surveys, and municipal notice dates for a proposed bus depot expansion.",
+      "courtName": "Administrative Appeals Tribunal (Fictional)",
+      "hearingDate": "2026-04-11",
+      "status": "Completed",
+      "isDemo": true,
+      "ownerId": null,
+      "audioFileId": "audio-demo-103",
+      "createdAt": "2026-04-12T10:05:00.000Z",
+      "updatedAt": "2026-04-12T10:14:00.000Z"
+    }
+  ],
+  "audioFiles": [
+    {
+      "id": "audio-demo-101",
+      "caseId": "case-demo-101",
+      "originalName": "demo_cv_2026_0418_evidentiary_hearing.wav",
+      "mimeType": "audio/wav",
+      "sizeBytes": 14822400,
+      "durationSeconds": 312,
+      "storageKey": "demo-placeholder-101.wav",
+      "sampleRate": "16 kHz",
+      "channels": 1,
+      "uploadedAt": "2026-03-19T09:15:12.000Z",
+      "hasPlayableFile": false
+    },
+    {
+      "id": "audio-demo-102",
+      "caseId": "case-demo-102",
+      "originalName": "demo_arb_2026_0192_panel_session.mp3",
+      "mimeType": "audio/mpeg",
+      "sizeBytes": 9411200,
+      "durationSeconds": 268,
+      "storageKey": "demo-placeholder-102.mp3",
+      "sampleRate": "44.1 kHz",
+      "channels": 1,
+      "uploadedAt": "2026-04-03T14:20:22.000Z",
+      "hasPlayableFile": false
+    },
+    {
+      "id": "audio-demo-103",
+      "caseId": "case-demo-103",
+      "originalName": "demo_adm_2026_0874_zoning_appeal.m4a",
+      "mimeType": "audio/mp4",
+      "sizeBytes": 6280400,
+      "durationSeconds": 215,
+      "storageKey": "demo-placeholder-103.m4a",
+      "sampleRate": "48 kHz",
+      "channels": 2,
+      "uploadedAt": "2026-04-12T10:05:18.000Z",
+      "hasPlayableFile": false
+    }
+  ],
+  "transcriptions": [
+    {
+      "id": "tr-demo-101",
+      "caseId": "case-demo-101",
+      "audioFileId": "audio-demo-101",
+      "rawTranscript": "Synthetic demonstration transcript for Case CV-2026-0418. Meridian Logistics alleges temperature fluctuations caused $142,500 in spoiled freight under Section 7.3 of the Cold-Storage Lease Agreement dated October 12, 2025. Witnesses debate whether the Exhibit B maintenance log was signed on January 14 or January 17, 2026, and whether sensor Unit C-4 had a documented outage prior to the cargo arrival.",
+      "provider": "Demo Fixture (Synthetic)",
+      "language": "en-US",
+      "wordCount": 386,
+      "durationSeconds": 312,
+      "createdAt": "2026-03-19T09:18:40.000Z"
+    },
+    {
+      "id": "tr-demo-102",
+      "caseId": "case-demo-102",
+      "audioFileId": "audio-demo-102",
+      "rawTranscript": "Synthetic demonstration transcript for Case ARB-2026-0192. The arbitration panel reviewed whether scaffolding inspection tag S-19 was affixed on February 9, 2026 before subcontractors accessed Deck 3, referencing Exhibit 4 site photographs and Safety Directive 11-B.",
+      "provider": "Demo Fixture (Synthetic)",
+      "language": "en-US",
+      "wordCount": 244,
+      "durationSeconds": 268,
+      "createdAt": "2026-04-03T14:24:10.000Z"
+    },
+    {
+      "id": "tr-demo-103",
+      "caseId": "case-demo-103",
+      "audioFileId": "audio-demo-103",
+      "rawTranscript": "Synthetic demonstration transcript for Case ADM-2026-0874. The tribunal reviewed Parcel Survey Map P-22, acoustic monitoring audio recordings from February 28, 2026, and whether the 30-day public notice period required under Municipal Code 18.40 was satisfied prior to the March hearing.",
+      "provider": "Demo Fixture (Synthetic)",
+      "language": "en-US",
+      "wordCount": 198,
+      "durationSeconds": 215,
+      "createdAt": "2026-04-12T10:08:30.000Z"
+    }
+  ],
+  "speakers": [
+    {
+      "id": "sp-101-1",
+      "caseId": "case-demo-101",
+      "speakerKey": "SPEAKER_1",
+      "label": "Speaker 1",
+      "assignedRole": "Judge",
+      "displayName": "Presiding Officer",
+      "notes": "Manually verified against hearing docket roll call.",
+      "segmentCount": 3,
+      "totalDurationSeconds": 56,
+      "manuallyVerified": true
+    },
+    {
+      "id": "sp-101-2",
+      "caseId": "case-demo-101",
+      "speakerKey": "SPEAKER_2",
+      "label": "Speaker 2",
+      "assignedRole": "Lawyer",
+      "displayName": "Counsel for Claimant",
+      "notes": "Manually labeled during demo seed setup.",
+      "segmentCount": 3,
+      "totalDurationSeconds": 98,
+      "manuallyVerified": true
+    },
+    {
+      "id": "sp-101-3",
+      "caseId": "case-demo-101",
+      "speakerKey": "SPEAKER_3",
+      "label": "Speaker 3",
+      "assignedRole": "Unknown",
+      "displayName": "",
+      "notes": "Role intentionally left Unknown pending human reviewer confirmation.",
+      "segmentCount": 3,
+      "totalDurationSeconds": 108,
+      "manuallyVerified": false
+    },
+    {
+      "id": "sp-102-1",
+      "caseId": "case-demo-102",
+      "speakerKey": "SPEAKER_1",
+      "label": "Speaker 1",
+      "assignedRole": "Arbitrator",
+      "displayName": "Panel Chair",
+      "notes": "Manually assigned.",
+      "segmentCount": 2,
+      "totalDurationSeconds": 42,
+      "manuallyVerified": true
+    },
+    {
+      "id": "sp-102-2",
+      "caseId": "case-demo-102",
+      "speakerKey": "SPEAKER_2",
+      "label": "Speaker 2",
+      "assignedRole": "Witness",
+      "displayName": "Site Supervisor",
+      "notes": "Manually assigned.",
+      "segmentCount": 2,
+      "totalDurationSeconds": 92,
+      "manuallyVerified": true
+    },
+    {
+      "id": "sp-103-1",
+      "caseId": "case-demo-103",
+      "speakerKey": "SPEAKER_1",
+      "label": "Speaker 1",
+      "assignedRole": "Unknown",
+      "displayName": "",
+      "notes": "Pending manual role assignment.",
+      "segmentCount": 2,
+      "totalDurationSeconds": 65,
+      "manuallyVerified": false
+    },
+    {
+      "id": "sp-103-2",
+      "caseId": "case-demo-103",
+      "speakerKey": "SPEAKER_2",
+      "label": "Speaker 2",
+      "assignedRole": "Counsel",
+      "displayName": "Municipal Counsel",
+      "notes": "Manually verified.",
+      "segmentCount": 2,
+      "totalDurationSeconds": 74,
+      "manuallyVerified": true
+    }
+  ],
+  "transcriptSegments": [
+    {
+      "id": "seg-101-1",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-1",
+      "speakerKey": "SPEAKER_1",
+      "startSeconds": 12,
+      "endSeconds": 28,
+      "timestamp": "00:00:12",
+      "text": "We are on the record in Case CV-2026-0418, Meridian Logistics versus Alderbridge Warehousing. Before proceeding with Exhibit B, please confirm the date the refrigeration maintenance log was executed.",
+      "confidence": "High",
+      "confidenceReason": "Clear opening statement with minimal overlapping audio."
+    },
+    {
+      "id": "seg-101-2",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-2",
+      "speakerKey": "SPEAKER_2",
+      "startSeconds": 30,
+      "endSeconds": 62,
+      "timestamp": "00:00:30",
+      "text": "Thank you. Under Section 7.3 of the Cold-Storage Lease Agreement signed October 12, 2025, Alderbridge was required to maintain Unit C-4 between two and four degrees Celsius. The claimant alleges $142,500 in spoiled freight discovered on January 21, 2026. Exhibit B bears a signature dated January 14, 2026.",
+      "confidence": "High",
+      "confidenceReason": "Distinct acoustic channel and unambiguous numeric values."
+    },
+    {
+      "id": "seg-101-3",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-3",
+      "speakerKey": "SPEAKER_3",
+      "startSeconds": 66,
+      "endSeconds": 102,
+      "timestamp": "00:01:06",
+      "text": "I need to clarify that date. The maintenance vendor did not finish servicing Unit C-4 until January 17, 2026. The January 14 entry on Exhibit B only reflects the preliminary inspection request, not the final clearance signature.",
+      "confidence": "High",
+      "confidenceReason": "Single speaker turn with crisp articulation."
+    },
+    {
+      "id": "seg-101-4",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-2",
+      "speakerKey": "SPEAKER_2",
+      "startSeconds": 108,
+      "endSeconds": 142,
+      "timestamp": "00:01:48",
+      "text": "Wait, your earlier written witness statement signed February 4, 2026 said Unit C-4 had zero unscheduled outages between January 10 and January 20. Yet the automated CSV export marked Exhibit C shows a six-hour alert on January 18 at Harbor Annex Bay 3.",
+      "confidence": "Medium",
+      "confidenceReason": "Moderate background rustling near microphone when referencing Exhibit C."
+    },
+    {
+      "id": "seg-101-5",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-3",
+      "speakerKey": "SPEAKER_3",
+      "startSeconds": 146,
+      "endSeconds": 184,
+      "timestamp": "00:02:26",
+      "text": "That alert was a sensor calibration drift during the defrost cycle, not a power outage. The backup compressor remained running according to the shift email sent by Elena Vance. I do not have the raw calibration ticket with me today.",
+      "confidence": "Medium",
+      "confidenceReason": "Fast pacing and technical phrasing; human check of \"defrost cycle\" advised."
+    },
+    {
+      "id": "seg-101-6",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-1",
+      "speakerKey": "SPEAKER_1",
+      "startSeconds": 190,
+      "endSeconds": 210,
+      "timestamp": "00:03:10",
+      "text": "Please state whether the photograph bundle labeled Exhibit D was captured before or after the pallet unloading team opened Bay 3 on January 21.",
+      "confidence": "High",
+      "confidenceReason": "Clean audio boundary."
+    },
+    {
+      "id": "seg-101-7",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-3",
+      "speakerKey": "SPEAKER_3",
+      "startSeconds": 214,
+      "endSeconds": 248,
+      "timestamp": "00:03:34",
+      "text": "The photographs in Exhibit D were taken by the receiving clerk roughly twenty minutes after the doors opened, so the ambient warm air may explain why the top pallet read seven degrees. We also have CCTV clip E-09 from the loading dock corridor.",
+      "confidence": "High",
+      "confidenceReason": "Clear statement with direct exhibit citation."
+    },
+    {
+      "id": "seg-101-8",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-2",
+      "speakerKey": "SPEAKER_2",
+      "startSeconds": 254,
+      "endSeconds": 286,
+      "timestamp": "00:04:14",
+      "text": "Claimant requests leave to submit the certified vendor calibration ticket and the original metadata timestamps for CCTV clip E-09 prior to closing submissions. We also cite Commercial Damages Code Section 14.2 regarding mitigation duties.",
+      "confidence": "High",
+      "confidenceReason": "Clear closing request."
+    },
+    {
+      "id": "seg-101-9",
+      "caseId": "case-demo-101",
+      "transcriptionId": "tr-demo-101",
+      "speakerId": "sp-101-1",
+      "speakerKey": "SPEAKER_1",
+      "startSeconds": 290,
+      "endSeconds": 310,
+      "timestamp": "00:04:50",
+      "text": "Noted. Both parties have fourteen days to supplement the record with the raw calibration ticket and authenticated timestamp logs before any factual finding is considered.",
+      "confidence": "High",
+      "confidenceReason": "Clear procedural instruction."
+    },
+    {
+      "id": "seg-102-1",
+      "caseId": "case-demo-102",
+      "transcriptionId": "tr-demo-102",
+      "speakerId": "sp-102-1",
+      "speakerKey": "SPEAKER_1",
+      "startSeconds": 8,
+      "endSeconds": 30,
+      "timestamp": "00:00:08",
+      "text": "Session opens for ARB-2026-0192, Northbank Construction Safety Arbitration. Counsel referred to Safety Directive 11-B concerning Deck 3 scaffolding certification tag S-19.",
+      "confidence": "High",
+      "confidenceReason": "Clear panel introduction."
+    },
+    {
+      "id": "seg-102-2",
+      "caseId": "case-demo-102",
+      "transcriptionId": "tr-demo-102",
+      "speakerId": "sp-102-2",
+      "speakerKey": "SPEAKER_2",
+      "startSeconds": 34,
+      "endSeconds": 82,
+      "timestamp": "00:00:34",
+      "text": "I inspected Deck 3 on February 9, 2026 at 07:30 and signed tag S-19 before the crew arrived. Exhibit 4, the morning photograph sent by Marcus Cole, shows the green inspection tag mounted beside the west ladder.",
+      "confidence": "High",
+      "confidenceReason": "Distinct speech turn."
+    },
+    {
+      "id": "seg-102-3",
+      "caseId": "case-demo-102",
+      "transcriptionId": "tr-demo-102",
+      "speakerId": "sp-102-1",
+      "speakerKey": "SPEAKER_1",
+      "startSeconds": 88,
+      "endSeconds": 108,
+      "timestamp": "00:01:28",
+      "text": "The gate entry log from Ironridge Access Systems indicates subcontractor badges scanned in at 06:55 on February 9. How do you reconcile that thirty-five-minute gap?",
+      "confidence": "High",
+      "confidenceReason": "Clear timestamped question."
+    },
+    {
+      "id": "seg-102-4",
+      "caseId": "case-demo-102",
+      "transcriptionId": "tr-demo-102",
+      "speakerId": "sp-102-2",
+      "speakerKey": "SPEAKER_2",
+      "startSeconds": 112,
+      "endSeconds": 156,
+      "timestamp": "00:01:52",
+      "text": "Workers scan at the perimeter fence to attend the toolbox briefing in the trailer before climbing Deck 3. Scanning at 06:55 does not mean anyone stepped onto the scaffold prior to 07:30.",
+      "confidence": "Medium",
+      "confidenceReason": "Brief cross-talk at the start of the response."
+    },
+    {
+      "id": "seg-103-1",
+      "caseId": "case-demo-103",
+      "transcriptionId": "tr-demo-103",
+      "speakerId": "sp-103-1",
+      "speakerKey": "SPEAKER_1",
+      "startSeconds": 10,
+      "endSeconds": 42,
+      "timestamp": "00:00:10",
+      "text": "In ADM-2026-0874, residents living near Parcel 14B object that the mailed notice for the proposed bus depot expansion was postmarked only twenty-one days before the meeting, shorter than the thirty days listed in Municipal Code 18.40.",
+      "confidence": "High",
+      "confidenceReason": "Clear statement with statute citation."
+    },
+    {
+      "id": "seg-103-2",
+      "caseId": "case-demo-103",
+      "transcriptionId": "tr-demo-103",
+      "speakerId": "sp-103-2",
+      "speakerKey": "SPEAKER_2",
+      "startSeconds": 46,
+      "endSeconds": 86,
+      "timestamp": "00:00:46",
+      "text": "The Civic Transit Authority published the digital notice on February 1, 2026 and submitted Parcel Survey Map P-22 along with the February 28 acoustic audio recording from meter station M-4 showing average night levels of 54 decibels.",
+      "confidence": "High",
+      "confidenceReason": "Clear numeric details."
+    },
+    {
+      "id": "seg-103-3",
+      "caseId": "case-demo-103",
+      "transcriptionId": "tr-demo-103",
+      "speakerId": "sp-103-1",
+      "speakerKey": "SPEAKER_1",
+      "startSeconds": 92,
+      "endSeconds": 125,
+      "timestamp": "00:01:32",
+      "text": "Does Municipal Code 18.40 treat web publication alone as sufficient notice when postal mailings were sent nine days late? That legal interpretation remains unresolved in the submitted brief.",
+      "confidence": "Medium",
+      "confidenceReason": "Lower recording volume at end of segment."
+    },
+    {
+      "id": "seg-103-4",
+      "caseId": "case-demo-103",
+      "transcriptionId": "tr-demo-103",
+      "speakerId": "sp-103-2",
+      "speakerKey": "SPEAKER_2",
+      "startSeconds": 130,
+      "endSeconds": 164,
+      "timestamp": "00:02:10",
+      "text": "We agree to submit the postal receipt ledger for Parcel 14B and request an adjournment if the board determines supplemental mail notice is required.",
+      "confidence": "High",
+      "confidenceReason": "Clear concluding remark."
+    }
+  ],
+  "legalEntities": [
+    {
+      "id": "ent-101-1",
+      "caseId": "case-demo-101",
+      "category": "Organization",
+      "name": "Meridian Logistics",
+      "contextNote": "Claimant party in the cold-storage lease dispute.",
+      "quote": "We are on the record in Case CV-2026-0418, Meridian Logistics versus Alderbridge Warehousing.",
+      "timestamp": "00:00:12",
+      "speakerLabel": "Speaker 1 – Judge",
+      "confidence": "High",
+      "confidenceReason": "Explicitly named on the record at hearing opening.",
+      "reviewStatus": "Verified"
+    },
+    {
+      "id": "ent-101-2",
+      "caseId": "case-demo-101",
+      "category": "Organization",
+      "name": "Alderbridge Warehousing",
+      "contextNote": "Respondent warehouse operator responsible for Unit C-4.",
+      "quote": "Alderbridge was required to maintain Unit C-4 between two and four degrees Celsius.",
+      "timestamp": "00:00:30",
+      "speakerLabel": "Speaker 2 – Lawyer",
+      "confidence": "High",
+      "confidenceReason": "Explicit entity name repeated consistently across turns.",
+      "reviewStatus": "Verified"
+    },
+    {
+      "id": "ent-101-3",
+      "caseId": "case-demo-101",
+      "category": "Person",
+      "name": "Elena Vance",
+      "contextNote": "Referenced as author of a shift email concerning the backup compressor.",
+      "quote": "The backup compressor remained running according to the shift email sent by Elena Vance.",
+      "timestamp": "00:02:26",
+      "speakerLabel": "Speaker 3 (Role unknown)",
+      "confidence": "Medium",
+      "confidenceReason": "Mentioned indirectly by speaker; verify spelling against shift email header.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ent-101-4",
+      "caseId": "case-demo-101",
+      "category": "Case Reference",
+      "name": "CV-2026-0418",
+      "contextNote": "Primary civil docket number cited at start of hearing.",
+      "quote": "We are on the record in Case CV-2026-0418",
+      "timestamp": "00:00:12",
+      "speakerLabel": "Speaker 1 – Judge",
+      "confidence": "High",
+      "confidenceReason": "Exact alphanumeric match with case header.",
+      "reviewStatus": "Verified"
+    },
+    {
+      "id": "ent-101-5",
+      "caseId": "case-demo-101",
+      "category": "Legal Section",
+      "name": "Section 7.3 (Cold-Storage Lease Agreement)",
+      "contextNote": "Contract clause governing target refrigeration temperature range.",
+      "quote": "Under Section 7.3 of the Cold-Storage Lease Agreement signed October 12, 2025",
+      "timestamp": "00:00:30",
+      "speakerLabel": "Speaker 2 – Lawyer",
+      "confidence": "High",
+      "confidenceReason": "Direct statutory/contractual clause citation.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ent-101-6",
+      "caseId": "case-demo-101",
+      "category": "Financial Amount",
+      "name": "$142,500",
+      "contextNote": "Alleged value of spoiled freight claimed by Meridian Logistics.",
+      "quote": "The claimant alleges $142,500 in spoiled freight discovered on January 21, 2026.",
+      "timestamp": "00:00:30",
+      "speakerLabel": "Speaker 2 – Lawyer",
+      "confidence": "High",
+      "confidenceReason": "Clear numeric currency amount stated verbatim.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ent-101-7",
+      "caseId": "case-demo-101",
+      "category": "Location",
+      "name": "Harbor Annex Bay 3",
+      "contextNote": "Storage bay linked to the January 18 temperature alert and January 21 photos.",
+      "quote": "shows a six-hour alert on January 18 at Harbor Annex Bay 3.",
+      "timestamp": "00:01:48",
+      "speakerLabel": "Speaker 2 – Lawyer",
+      "confidence": "Medium",
+      "confidenceReason": "Moderate audio noise during mention; confirm bay identifier.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ent-101-8",
+      "caseId": "case-demo-101",
+      "category": "Date",
+      "name": "January 14, 2026 / January 17, 2026",
+      "contextNote": "Contested execution vs servicing completion dates for Exhibit B.",
+      "quote": "The maintenance vendor did not finish servicing Unit C-4 until January 17, 2026.",
+      "timestamp": "00:01:06",
+      "speakerLabel": "Speaker 3 (Role unknown)",
+      "confidence": "High",
+      "confidenceReason": "Both dates stated clearly in consecutive turns.",
+      "reviewStatus": "Flagged"
+    },
+    {
+      "id": "ent-101-9",
+      "caseId": "case-demo-101",
+      "category": "Document Reference",
+      "name": "Exhibit B (Maintenance Log)",
+      "contextNote": "Disputed record containing signature and service entry.",
+      "quote": "Exhibit B bears a signature dated January 14, 2026.",
+      "timestamp": "00:00:30",
+      "speakerLabel": "Speaker 2 – Lawyer",
+      "confidence": "High",
+      "confidenceReason": "Explicit exhibit label repeated three times.",
+      "reviewStatus": "Verified"
+    },
+    {
+      "id": "ent-102-1",
+      "caseId": "case-demo-102",
+      "category": "Legal Section",
+      "name": "Safety Directive 11-B",
+      "contextNote": "Workplace scaffolding certification directive referenced by panel chair.",
+      "quote": "Counsel referred to Safety Directive 11-B concerning Deck 3 scaffolding certification tag S-19.",
+      "timestamp": "00:00:08",
+      "speakerLabel": "Speaker 1 – Arbitrator",
+      "confidence": "High",
+      "confidenceReason": "Verbatim policy reference.",
+      "reviewStatus": "Verified"
+    },
+    {
+      "id": "ent-102-2",
+      "caseId": "case-demo-102",
+      "category": "Person",
+      "name": "Marcus Cole",
+      "contextNote": "Sender of morning inspection photograph Exhibit 4.",
+      "quote": "Exhibit 4, the morning photograph sent by Marcus Cole",
+      "timestamp": "00:00:34",
+      "speakerLabel": "Speaker 2 – Witness",
+      "confidence": "High",
+      "confidenceReason": "Clearly articulated full name.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ent-102-3",
+      "caseId": "case-demo-102",
+      "category": "Organization",
+      "name": "Ironridge Access Systems",
+      "contextNote": "Provider of gate badge scan logs.",
+      "quote": "The gate entry log from Ironridge Access Systems indicates subcontractor badges scanned in at 06:55",
+      "timestamp": "00:01:28",
+      "speakerLabel": "Speaker 1 – Arbitrator",
+      "confidence": "High",
+      "confidenceReason": "Exact organization name stated clearly.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ent-103-1",
+      "caseId": "case-demo-103",
+      "category": "Legal Section",
+      "name": "Municipal Code 18.40",
+      "contextNote": "Governs the 30-day notice period for zoning expansion hearings.",
+      "quote": "shorter than the thirty days listed in Municipal Code 18.40.",
+      "timestamp": "00:00:10",
+      "speakerLabel": "Speaker 1 (Role unknown)",
+      "confidence": "High",
+      "confidenceReason": "Clear numeric citation.",
+      "reviewStatus": "Verified"
+    },
+    {
+      "id": "ent-103-2",
+      "caseId": "case-demo-103",
+      "category": "Court",
+      "name": "Administrative Appeals Tribunal (Fictional)",
+      "contextNote": "Hearing forum recorded in case header (not spoken aloud verbatim).",
+      "quote": "Not found in transcript.",
+      "timestamp": "00:00:00",
+      "speakerLabel": "Case Metadata",
+      "confidence": "Low",
+      "confidenceReason": "Present in docket header only; tribunal name not spoken in audio excerpt.",
+      "reviewStatus": "Unreviewed"
+    }
+  ],
+  "evidenceReferences": [
+    {
+      "id": "ev-101-1",
+      "caseId": "case-demo-101",
+      "title": "Cold-Storage Lease Agreement (Section 7.3)",
+      "description": "Governing commercial lease dated October 12, 2025 setting temperature compliance bounds (2–4 °C).",
+      "category": "Contract",
+      "mentionedBy": "Speaker 2 – Lawyer",
+      "timestamp": "00:00:30",
+      "supportingText": "Under Section 7.3 of the Cold-Storage Lease Agreement signed October 12, 2025, Alderbridge was required to maintain Unit C-4 between two and four degrees Celsius.",
+      "confidence": "High",
+      "confidenceReason": "Named formally with execution date and section number.",
+      "reviewStatus": "Verified"
+    },
+    {
+      "id": "ev-101-2",
+      "caseId": "case-demo-101",
+      "title": "Exhibit B — Refrigeration Maintenance Log",
+      "description": "Disputed log containing a January 14 signature vs. claimed January 17 service completion.",
+      "category": "Document",
+      "mentionedBy": "Speaker 2 – Lawyer",
+      "timestamp": "00:00:30",
+      "supportingText": "Exhibit B bears a signature dated January 14, 2026. ... The January 14 entry on Exhibit B only reflects the preliminary inspection request.",
+      "confidence": "High",
+      "confidenceReason": "Directly discussed by all three speakers.",
+      "reviewStatus": "Flagged"
+    },
+    {
+      "id": "ev-101-3",
+      "caseId": "case-demo-101",
+      "title": "Exhibit C — Automated Temperature CSV Export",
+      "description": "Sensor export indicating a six-hour alert on January 18 at Harbor Annex Bay 3.",
+      "category": "Document",
+      "mentionedBy": "Speaker 2 – Lawyer",
+      "timestamp": "00:01:48",
+      "supportingText": "Yet the automated CSV export marked Exhibit C shows a six-hour alert on January 18 at Harbor Annex Bay 3.",
+      "confidence": "Medium",
+      "confidenceReason": "Transcript references CSV contents indirectly; raw file not inspected here.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ev-101-4",
+      "caseId": "case-demo-101",
+      "title": "Exhibit D — Receiving Dock Photographs",
+      "description": "Photos taken roughly 20 minutes after Bay 3 doors opened on January 21, 2026.",
+      "category": "Photograph",
+      "mentionedBy": "Speaker 3 (Role unknown)",
+      "timestamp": "00:03:34",
+      "supportingText": "The photographs in Exhibit D were taken by the receiving clerk roughly twenty minutes after the doors opened",
+      "confidence": "High",
+      "confidenceReason": "Clear description of capture timing relative to unloading.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ev-101-5",
+      "caseId": "case-demo-101",
+      "title": "CCTV Clip E-09 — Loading Dock Corridor",
+      "description": "Video recording referenced for verifying door-opening timestamps.",
+      "category": "Audio/Video Recording",
+      "mentionedBy": "Speaker 3 (Role unknown)",
+      "timestamp": "00:03:34",
+      "supportingText": "We also have CCTV clip E-09 from the loading dock corridor.",
+      "confidence": "Medium",
+      "confidenceReason": "Clip metadata and authenticity are expressly pending submission.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ev-101-6",
+      "caseId": "case-demo-101",
+      "title": "Written Witness Statement (Feb 4, 2026)",
+      "description": "Prior signed statement asserting zero unscheduled outages between January 10 and 20.",
+      "category": "Witness Statement",
+      "mentionedBy": "Speaker 2 – Lawyer",
+      "timestamp": "00:01:48",
+      "supportingText": "your earlier written witness statement signed February 4, 2026 said Unit C-4 had zero unscheduled outages between January 10 and January 20.",
+      "confidence": "High",
+      "confidenceReason": "Specific document type and signing date referenced.",
+      "reviewStatus": "Flagged"
+    },
+    {
+      "id": "ev-102-1",
+      "caseId": "case-demo-102",
+      "title": "Exhibit 4 — Morning Scaffolding Photograph",
+      "description": "Image showing green inspection tag S-19 mounted near the west ladder.",
+      "category": "Photograph",
+      "mentionedBy": "Speaker 2 – Witness",
+      "timestamp": "00:00:34",
+      "supportingText": "Exhibit 4, the morning photograph sent by Marcus Cole, shows the green inspection tag mounted beside the west ladder.",
+      "confidence": "High",
+      "confidenceReason": "Direct exhibit reference with visual description.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ev-102-2",
+      "caseId": "case-demo-102",
+      "title": "Scaffolding Certification Tag S-19",
+      "description": "Physical safety inspection tag affixed on Deck 3.",
+      "category": "Physical Evidence",
+      "mentionedBy": "Speaker 1 – Arbitrator",
+      "timestamp": "00:00:08",
+      "supportingText": "Deck 3 scaffolding certification tag S-19.",
+      "confidence": "High",
+      "confidenceReason": "Tag identifier stated clearly.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ev-103-1",
+      "caseId": "case-demo-103",
+      "title": "Parcel Survey Map P-22",
+      "description": "Boundary survey submitted alongside acoustic test records.",
+      "category": "Document",
+      "mentionedBy": "Speaker 2 – Counsel",
+      "timestamp": "00:00:46",
+      "supportingText": "submitted Parcel Survey Map P-22 along with the February 28 acoustic audio recording",
+      "confidence": "High",
+      "confidenceReason": "Clear exhibit code stated on the record.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "ev-103-2",
+      "caseId": "case-demo-103",
+      "title": "Acoustic Recording (Meter Station M-4)",
+      "description": "February 28, 2026 audio measurement cited for 54 dB nighttime average.",
+      "category": "Audio/Video Recording",
+      "mentionedBy": "Speaker 2 – Counsel",
+      "timestamp": "00:00:46",
+      "supportingText": "February 28 acoustic audio recording from meter station M-4 showing average night levels of 54 decibels.",
+      "confidence": "Medium",
+      "confidenceReason": "Calibration methodology not described in excerpt.",
+      "reviewStatus": "Unreviewed"
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "con-101-1",
+      "caseId": "case-demo-101",
+      "title": "Unit C-4 Unscheduled Outage vs. Six-Hour Alert",
+      "firstStatement": "Your earlier written witness statement signed February 4, 2026 said Unit C-4 had zero unscheduled outages between January 10 and January 20.",
+      "firstSpeaker": "Speaker 2 – Lawyer (quoting prior statement)",
+      "firstTimestamp": "00:01:48",
+      "secondStatement": "The automated CSV export marked Exhibit C shows a six-hour alert on January 18 at Harbor Annex Bay 3. ... That alert was a sensor calibration drift during the defrost cycle, not a power outage.",
+      "secondSpeaker": "Speaker 3 (Role unknown)",
+      "secondTimestamp": "00:02:26",
+      "explanation": "The prior witness statement reports zero outages, while Exhibit C records a six-hour alert on January 18. The witness distinguishes a calibration drift from a power outage, making this an unresolved technical question rather than a proven falsehood until the raw calibration ticket is reviewed.",
+      "distinctionType": "Unresolved Factual Question",
+      "confidence": "High",
+      "confidenceReason": "Both statements and exhibit timestamps are quoted clearly; underlying technical ticket is missing from record.",
+      "reviewStatus": "Flagged"
+    },
+    {
+      "id": "con-101-2",
+      "caseId": "case-demo-101",
+      "title": "Exhibit B Execution Date: January 14 vs. January 17",
+      "firstStatement": "Exhibit B bears a signature dated January 14, 2026.",
+      "firstSpeaker": "Speaker 2 – Lawyer",
+      "firstTimestamp": "00:00:30",
+      "secondStatement": "The maintenance vendor did not finish servicing Unit C-4 until January 17, 2026. The January 14 entry on Exhibit B only reflects the preliminary inspection request, not the final clearance signature.",
+      "secondSpeaker": "Speaker 3 (Role unknown)",
+      "secondTimestamp": "00:01:06",
+      "explanation": "Two different dates (Jan 14 and Jan 17) are associated with Exhibit B. This may reflect a difference in interpretation between the intake request signature and final service completion rather than an outright factual contradiction.",
+      "distinctionType": "Missing Context",
+      "confidence": "Medium",
+      "confidenceReason": "Transcript does not include visual inspection of Exhibit B signature block or page count.",
+      "reviewStatus": "Unreviewed"
+    },
+    {
+      "id": "con-102-1",
+      "caseId": "case-demo-102",
+      "title": "Badge Scan Time (06:55) vs. Tag Inspection Time (07:30)",
+      "firstStatement": "The gate entry log from Ironridge Access Systems indicates subcontractor badges scanned in at 06:55 on February 9.",
+      "firstSpeaker": "Speaker 1 – Arbitrator",
+      "firstTimestamp": "00:01:28",
+      "secondStatement": "I inspected Deck 3 on February 9, 2026 at 07:30 and signed tag S-19 before the crew arrived. ... Workers scan at the perimeter fence to attend the toolbox briefing in the trailer before climbing Deck 3.",
+      "secondSpeaker": "Speaker 2 – Witness",
+      "secondTimestamp": "00:01:52",
+      "explanation": "The 35-minute interval creates an apparent timeline tension between site entry and scaffold certification, though the witness offers a contextual explanation (perimeter fence briefing before climbing). Corroborating deck-access records are not found in the transcript.",
+      "distinctionType": "Difference in Perspective",
+      "confidence": "Medium",
+      "confidenceReason": "Both timestamps are clear, yet no secondary deck check-in record is referenced.",
+      "reviewStatus": "Unreviewed"
+    }
+  ],
+  "legalInsights": [
+    {
+      "id": "ins-101",
+      "caseId": "case-demo-101",
+      "executiveSummary": "In this fictional hearing excerpt (CV-2026-0418), Meridian Logistics seeks $142,500 for allegedly spoiled cold-storage freight under Section 7.3 of a lease agreement dated October 12, 2025. The central review questions involve (1) whether Exhibit B reflects preliminary inspection (Jan 14) or completed service (Jan 17), (2) whether a six-hour Jan 18 alert in Exhibit C was sensor drift or an outage, and (3) whether Exhibit D photos were taken after bay doors opened. The presiding officer gave both parties 14 days to submit missing calibration and CCTV timestamp records.",
+      "caseOverview": "Commercial cold-storage lease dispute excerpt (synthetic demo data). No final liability determination was made during this recording. Exact proof of cargo temperature at unloading and raw sensor calibration ticket are marked pending.",
+      "importantStatements": [
+        {
+          "id": "ist-101-1",
+          "text": "Claimant states the alleged financial loss is $142,500 based on spoiled freight discovered January 21, 2026.",
+          "quote": "The claimant alleges $142,500 in spoiled freight discovered on January 21, 2026.",
+          "timestamp": "00:00:30",
+          "confidence": "High",
+          "confidenceReason": "Clear numeric claim on the record."
+        },
+        {
+          "id": "ist-101-2",
+          "text": "Witness clarifies the January 14 Exhibit B entry was a preliminary inspection request, not final clearance.",
+          "quote": "The January 14 entry on Exhibit B only reflects the preliminary inspection request, not the final clearance signature.",
+          "timestamp": "00:01:06",
+          "confidence": "High",
+          "confidenceReason": "Direct rebuttal statement with explicit distinction."
+        },
+        {
+          "id": "ist-101-3",
+          "text": "Presiding officer declines factual findings until raw calibration ticket and authenticated CCTV timestamps are submitted.",
+          "quote": "Both parties have fourteen days to supplement the record with the raw calibration ticket and authenticated timestamp logs",
+          "timestamp": "00:04:50",
+          "confidence": "High",
+          "confidenceReason": "Clear procedural ruling."
+        }
+      ],
+      "keyParticipants": [
+        {
+          "label": "Speaker 1 – Judge",
+          "roleNote": "Conducted procedural questioning and issued the 14-day supplemental filing deadline.",
+          "evidenceTimestamp": "00:00:12"
+        },
+        {
+          "label": "Speaker 2 – Lawyer",
+          "roleNote": "Advanced claimant allegations citing Section 7.3, Exhibit B, Exhibit C, and Commercial Damages Code Section 14.2.",
+          "evidenceTimestamp": "00:00:30"
+        },
+        {
+          "label": "Speaker 3 (Role unknown)",
+          "roleNote": "Provided operational testimony on servicing dates, defrost alert, and photo timing. Manual role assignment pending.",
+          "evidenceTimestamp": "00:01:06"
+        },
+        {
+          "label": "Elena Vance (non-speaking)",
+          "roleNote": "Referenced as author of a shift email concerning the backup compressor.",
+          "evidenceTimestamp": "00:02:26"
+        }
+      ],
+      "importantDates": [
+        {
+          "dateText": "October 12, 2025",
+          "context": "Signing date of the Cold-Storage Lease Agreement.",
+          "timestamp": "00:00:30"
+        },
+        {
+          "dateText": "January 14, 2026",
+          "context": "Date appearing on Exhibit B (disputed scope).",
+          "timestamp": "00:00:30"
+        },
+        {
+          "dateText": "January 17, 2026",
+          "context": "Claimed completion date for vendor servicing of Unit C-4.",
+          "timestamp": "00:01:06"
+        },
+        {
+          "dateText": "January 18, 2026",
+          "context": "Six-hour alert timestamp shown in Exhibit C CSV export.",
+          "timestamp": "00:01:48"
+        },
+        {
+          "dateText": "January 21, 2026",
+          "context": "Cargo unloading and Exhibit D photograph capture date.",
+          "timestamp": "00:03:34"
+        }
+      ],
+      "unansweredQuestions": [
+        {
+          "id": "uq-101-1",
+          "text": "Where is the raw vendor calibration ticket explaining the January 18 sensor alert?",
+          "quote": "I do not have the raw calibration ticket with me today.",
+          "timestamp": "00:02:26",
+          "confidence": "High",
+          "confidenceReason": "Explicitly stated as unavailable during the hearing."
+        },
+        {
+          "id": "uq-101-2",
+          "text": "What are the original metadata timestamps on CCTV clip E-09 showing when Bay 3 doors opened?",
+          "quote": "original metadata timestamps for CCTV clip E-09 prior to closing submissions.",
+          "timestamp": "00:04:14",
+          "confidence": "High",
+          "confidenceReason": "Explicitly deferred to supplemental filings."
+        },
+        {
+          "id": "uq-101-3",
+          "text": "Exact pallet core temperature readings inside Bay 3 prior to door opening.",
+          "quote": "Not found in transcript.",
+          "timestamp": "00:03:34",
+          "confidence": "Low",
+          "confidenceReason": "Only ambient top-pallet reading (7 °C) after doors opened is mentioned."
+        }
+      ],
+      "potentialReviewConcerns": [
+        {
+          "id": "prc-101-1",
+          "text": "Speaker 3 has not yet been formally assigned a legal role in Speaker Analysis.",
+          "quote": "Not found in transcript.",
+          "timestamp": "00:01:06",
+          "confidence": "Medium",
+          "confidenceReason": "Contextual cues suggest witness testimony, but role assignment requires human verification."
+        },
+        {
+          "id": "prc-101-2",
+          "text": "Potential discrepancy between the February 4 witness statement (\"zero unscheduled outages\") and Exhibit C (\"six-hour alert\").",
+          "quote": "shows a six-hour alert on January 18 at Harbor Annex Bay 3.",
+          "timestamp": "00:01:48",
+          "confidence": "High",
+          "confidenceReason": "Flagged for side-by-side documentary verification."
+        }
+      ],
+      "suggestedHumanReviewAreas": [
+        "Assign and verify the official role/name of Speaker 3 using the courtroom attendance register.",
+        "Inspect Exhibit B directly to distinguish preliminary inspection request vs. final completion signature.",
+        "Obtain the raw vendor calibration ticket referenced at 00:02:26 and cross-check Elena Vance’s shift email.",
+        "Verify original EXIF/NVR metadata timestamps for Exhibit D photos and CCTV clip E-09."
+      ],
+      "modelUsed": "Synthetic Demo Fixture (Gemini Schema Compatible)",
+      "generatedAt": "2026-03-19T09:24:00.000Z",
+      "limitationsNote": "This summary is generated from synthetic demonstration data strictly for academic review. AI-assisted findings are not legal advice or proven facts."
+    },
+    {
+      "id": "ins-102",
+      "caseId": "case-demo-102",
+      "executiveSummary": "Fictional arbitration excerpt (ARB-2026-0192) examining whether scaffolding tag S-19 was signed before subcontractors stepped onto Deck 3 on February 9, 2026. Gate logs show entry at 06:55 while the witness reports signing tag S-19 at 07:30 after a perimeter safety briefing.",
+      "caseOverview": "Focused workplace safety compliance dispute referencing Safety Directive 11-B and Exhibit 4 morning photography. Independent deck-access logs are not found in transcript.",
+      "importantStatements": [
+        {
+          "id": "ist-102-1",
+          "text": "Witness confirms signing tag S-19 at 07:30 on February 9, 2026.",
+          "quote": "I inspected Deck 3 on February 9, 2026 at 07:30 and signed tag S-19 before the crew arrived.",
+          "timestamp": "00:00:34",
+          "confidence": "High",
+          "confidenceReason": "Clear first-person testimony."
+        }
+      ],
+      "keyParticipants": [
+        {
+          "label": "Speaker 1 – Arbitrator",
+          "roleNote": "Questioned the 35-minute gap between badge scan and tag signing.",
+          "evidenceTimestamp": "00:01:28"
+        },
+        {
+          "label": "Speaker 2 – Witness",
+          "roleNote": "Described morning toolbox briefing workflow.",
+          "evidenceTimestamp": "00:01:52"
+        }
+      ],
+      "importantDates": [
+        {
+          "dateText": "February 9, 2026 (06:55 & 07:30)",
+          "context": "Gate scan timestamp vs. tag inspection timestamp.",
+          "timestamp": "00:01:28"
+        }
+      ],
+      "unansweredQuestions": [
+        {
+          "id": "uq-102-1",
+          "text": "Is there an attendance sheet or camera log confirming when workers left the briefing trailer for Deck 3?",
+          "quote": "Not found in transcript.",
+          "timestamp": "00:01:52",
+          "confidence": "Medium",
+          "confidenceReason": "Briefing procedure stated verbally without corroborating record."
+        }
+      ],
+      "potentialReviewConcerns": [
+        {
+          "id": "prc-102-1",
+          "text": "35-minute interval between perimeter scan and scaffold inspection sign-off requires corroboration.",
+          "quote": "How do you reconcile that thirty-five-minute gap?",
+          "timestamp": "00:01:28",
+          "confidence": "Medium",
+          "confidenceReason": "Explicitly questioned by arbitrator."
+        }
+      ],
+      "suggestedHumanReviewAreas": [
+        "Review toolbox briefing sign-in sheet for February 9, 2026.",
+        "Check timestamp metadata on Exhibit 4 sent by Marcus Cole."
+      ],
+      "modelUsed": "Synthetic Demo Fixture (Gemini Schema Compatible)",
+      "generatedAt": "2026-04-03T14:31:00.000Z",
+      "limitationsNote": "Synthetic demonstration record only. Verify all timestamps against primary site records."
+    },
+    {
+      "id": "ins-103",
+      "caseId": "case-demo-103",
+      "executiveSummary": "Fictional administrative appeal (ADM-2026-0874) concerning notice requirements under Municipal Code 18.40 for a proposed bus depot expansion near Parcel 14B. Mailed notices were allegedly postmarked 9 days short of the 30-day period, while digital notice was published on February 1, 2026.",
+      "caseOverview": "Procedural notice sufficiency hearing referencing Parcel Survey Map P-22 and acoustic meter station M-4 recordings (54 dB average nighttime level).",
+      "importantStatements": [
+        {
+          "id": "ist-103-1",
+          "text": "Unresolved legal question raised on whether web publication satisfies the 30-day rule when mail is late.",
+          "quote": "Does Municipal Code 18.40 treat web publication alone as sufficient notice when postal mailings were sent nine days late?",
+          "timestamp": "00:01:32",
+          "confidence": "High",
+          "confidenceReason": "Explicit legal question left open on the record."
+        }
+      ],
+      "keyParticipants": [
+        {
+          "label": "Speaker 1 (Role unknown)",
+          "roleNote": "Raised postal notice timeline objection.",
+          "evidenceTimestamp": "00:00:10"
+        },
+        {
+          "label": "Speaker 2 – Counsel",
+          "roleNote": "Presented web notice date and acoustic monitoring summary.",
+          "evidenceTimestamp": "00:00:46"
+        }
+      ],
+      "importantDates": [
+        {
+          "dateText": "February 1, 2026",
+          "context": "Digital notice publication date.",
+          "timestamp": "00:00:46"
+        },
+        {
+          "dateText": "February 28, 2026",
+          "context": "Acoustic recording date at meter station M-4.",
+          "timestamp": "00:00:46"
+        }
+      ],
+      "unansweredQuestions": [
+        {
+          "id": "uq-103-1",
+          "text": "Does Municipal Code 18.40 require both postal and digital notice to meet 30 days?",
+          "quote": "That legal interpretation remains unresolved in the submitted brief.",
+          "timestamp": "00:01:32",
+          "confidence": "High",
+          "confidenceReason": "Explicitly noted as unresolved."
+        }
+      ],
+      "potentialReviewConcerns": [
+        {
+          "id": "prc-103-1",
+          "text": "Speaker 1 role remains unassigned pending verification.",
+          "quote": "Not found in transcript.",
+          "timestamp": "00:00:10",
+          "confidence": "Low",
+          "confidenceReason": "Role requires human confirmation."
+        }
+      ],
+      "suggestedHumanReviewAreas": [
+        "Inspect postal receipt ledger for Parcel 14B.",
+        "Have qualified legal counsel review statutory text of Municipal Code 18.40."
+      ],
+      "modelUsed": "Synthetic Demo Fixture (Gemini Schema Compatible)",
+      "generatedAt": "2026-04-12T10:14:00.000Z",
+      "limitationsNote": "Synthetic demonstration record only. Statutory interpretation requires human legal counsel."
+    }
+  ],
+  "processingJobs": [
+    {
+      "id": "job-demo-101",
+      "caseId": "case-demo-101",
+      "status": "completed",
+      "progress": 100,
+      "currentStep": "Completed",
+      "steps": [
+        {
+          "key": "upload",
+          "label": "Audio validated & stored",
+          "status": "completed"
+        },
+        {
+          "key": "asr",
+          "label": "Speech recognition",
+          "status": "completed"
+        },
+        {
+          "key": "diarization",
+          "label": "Speaker diarization",
+          "status": "completed"
+        },
+        {
+          "key": "entities",
+          "label": "Entity & evidence extraction",
+          "status": "completed"
+        },
+        {
+          "key": "contradictions",
+          "label": "Contradiction detection",
+          "status": "completed"
+        },
+        {
+          "key": "insights",
+          "label": "AI legal insights generated",
+          "status": "completed"
+        }
+      ],
+      "createdAt": "2026-03-19T09:15:15.000Z",
+      "updatedAt": "2026-03-19T09:24:00.000Z"
+    },
+    {
+      "id": "job-demo-102",
+      "caseId": "case-demo-102",
+      "status": "completed",
+      "progress": 100,
+      "currentStep": "Completed",
+      "steps": [
+        {
+          "key": "upload",
+          "label": "Audio validated & stored",
+          "status": "completed"
+        },
+        {
+          "key": "asr",
+          "label": "Speech recognition",
+          "status": "completed"
+        },
+        {
+          "key": "diarization",
+          "label": "Speaker diarization",
+          "status": "completed"
+        },
+        {
+          "key": "entities",
+          "label": "Entity & evidence extraction",
+          "status": "completed"
+        },
+        {
+          "key": "contradictions",
+          "label": "Contradiction detection",
+          "status": "completed"
+        },
+        {
+          "key": "insights",
+          "label": "AI legal insights generated",
+          "status": "completed"
+        }
+      ],
+      "createdAt": "2026-04-03T14:20:25.000Z",
+      "updatedAt": "2026-04-03T14:31:00.000Z"
+    },
+    {
+      "id": "job-demo-103",
+      "caseId": "case-demo-103",
+      "status": "completed",
+      "progress": 100,
+      "currentStep": "Completed",
+      "steps": [
+        {
+          "key": "upload",
+          "label": "Audio validated & stored",
+          "status": "completed"
+        },
+        {
+          "key": "asr",
+          "label": "Speech recognition",
+          "status": "completed"
+        },
+        {
+          "key": "diarization",
+          "label": "Speaker diarization",
+          "status": "completed"
+        },
+        {
+          "key": "entities",
+          "label": "Entity & evidence extraction",
+          "status": "completed"
+        },
+        {
+          "key": "contradictions",
+          "label": "Contradiction detection",
+          "status": "completed"
+        },
+        {
+          "key": "insights",
+          "label": "AI legal insights generated",
+          "status": "completed"
+        }
+      ],
+      "createdAt": "2026-04-12T10:05:22.000Z",
+      "updatedAt": "2026-04-12T10:14:00.000Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-demo-101",
+      "caseId": "case-demo-101",
+      "caseTitle": "Meridian Logistics v. Alderbridge Warehousing",
+      "caseNumber": "CV-2026-0418",
+      "generatedBy": "Demo Fixture",
+      "generatedAt": "2026-03-19T09:26:00.000Z",
+      "format": "PDF",
+      "pageCount": 4,
+      "sizeBytes": 18420,
+      "includesTranscript": true,
+      "isDemo": true
+    },
+    {
+      "id": "rep-demo-102",
+      "caseId": "case-demo-102",
+      "caseTitle": "Northbank Construction Safety Arbitration",
+      "caseNumber": "ARB-2026-0192",
+      "generatedBy": "Demo Fixture",
+      "generatedAt": "2026-04-03T14:35:00.000Z",
+      "format": "PDF",
+      "pageCount": 3,
+      "sizeBytes": 13250,
+      "includesTranscript": true,
+      "isDemo": true
+    },
+    {
+      "id": "rep-23c2a782",
+      "caseId": "case-demo-101",
+      "caseTitle": "Meridian Logistics v. Alderbridge Warehousing",
+      "caseNumber": "CV-2026-0418",
+      "generatedBy": "Legal Reviewer",
+      "generatedAt": "2026-12-23T05:51:37.232Z",
+      "format": "PDF",
+      "pageCount": 4,
+      "sizeBytes": 17000,
+      "includesTranscript": true,
+      "isDemo": true
+    }
+  ],
+  "reviewNotes": [
+    {
+      "id": "note-101-1",
+      "caseId": "case-demo-101",
+      "targetType": "contradiction",
+      "targetId": "con-101-1",
+      "authorName": "Faculty Reviewer (Demo)",
+      "authorRole": "Legal Analyst",
+      "content": "Confirm whether \"defrost cycle calibration drift\" appears in the raw maintenance ticket once filed.",
+      "createdAt": "2026-03-20T11:10:00.000Z"
+    },
+    {
+      "id": "note-101-2",
+      "caseId": "case-demo-101",
+      "targetType": "case",
+      "authorName": "Faculty Reviewer (Demo)",
+      "authorRole": "Legal Analyst",
+      "content": "Speaker 3 deliberately kept as Role Unknown to demonstrate manual verification workflow.",
+      "createdAt": "2026-03-20T11:14:00.000Z"
+    }
+  ]
+}

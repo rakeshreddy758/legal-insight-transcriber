@@ -1,0 +1,6 @@
+{
+  "name": "Legal Insight Transcriber",
+  "description": "AI-assisted courtroom audio transcription, speaker diarization, legal entity extraction, evidence analysis, contradiction detection, and structured PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
